@@ -1,5 +1,7 @@
 Welcome to the SampleGuvi wiki!
 
+
+
 # SampleGuvi
 
 An android app to show nearby teachers/learns and to facilitate communication.
@@ -27,6 +29,12 @@ Click on the marker
 Long press on the name of the user
 
 </ol>
+
+#Tools used
+<ul>
+<li>Android studio</li>
+<li>Google maps V2 </li>
+<li>PHP and mySQL for the backend</li></ul>
 
 #Bugs and problems
 Not tested on Android 6 due to lack of hardware
